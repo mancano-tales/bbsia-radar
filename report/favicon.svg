@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Ferramentas</title>
+  <clipPath id="corners"><rect width="64" height="64" rx="14"/></clipPath>
+  <g clip-path="url(#corners)">
+    <rect id="tile" width="64" height="64" fill="#6D2839"/>
+    <circle id="sun" cx="46" cy="16" r="9" fill="#F6C99F"/>
+    <path id="desk" d="M4 32h56v8H4zM8 40h8v24H8zM36 40h20v24H36z" fill="#FFF6EA"/>
+    <path id="drawer" d="M40 48h12v4H40z" fill="#6D2839"/>
+  </g>
+</svg>

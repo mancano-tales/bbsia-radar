@@ -7,6 +7,7 @@ project:
     - metodo.qmd
     - relatorio.qmd
 website:
+  favicon: favicon.svg
   title: "Radar de soluções de IA brasileiras"
   description: >-
     Proposta independente de Tales Mançano, voluntário do BBSIA: procurar soluções
